@@ -372,7 +372,7 @@ StyleSheet! {
             align_items: AlignItems::Center,
             justify_content: JustifyContent::Center,
         },
-        btn_primary_text: { font_size: 16, font_weight: FontWeight::BOLD, color: Colors::WHITE },
+        btn_primary_text: { font_size: 16, font_weight: FontWeight::BOLD, color: BLUE },
         btn_delete: {
             height: 60,
             border_radius: 14,
